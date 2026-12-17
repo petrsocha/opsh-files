@@ -1,0 +1,9 @@
+INFO server started
+ERROR connection failed
+WARNING low memory
+INFO user login
+ERROR file not found
+INFO backup completed
+WARNING disk space low
+ERROR timeout
+INFO server stopped
