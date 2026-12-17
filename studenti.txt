@@ -1,0 +1,9 @@
+Petr;Novak;21;85
+Jana;Svobodova;19;92
+Adam;Dvorak;22;78
+Eva;Novotna;20;95
+Petr;Novak;21;85
+Karel;Cerny;23;67
+Lucie;Prochazkova;19;88
+Adam;Dvorak;22;78
+Tomas;Maly;24;73
